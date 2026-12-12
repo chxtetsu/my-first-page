@@ -1,0 +1,177 @@
+
+/* Основные настройки страницы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f6fa;
+    color: #202431;
+    line-height: 1.6;
+}
+
+/* Основной контейнер */
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 50px 24px;
+}
+
+/* Приветственный блок */
+.hero {
+    background: #ffffff;
+    padding: 55px 45px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.subtitle {
+    color: #6c63ff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #6c63ff;
+}
+
+.description {
+    color: #626779;
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 28px;
+}
+
+/* Кнопка GitHub */
+.github-button {
+    display: inline-block;
+    background: #6c63ff;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.github-button:hover {
+    background: #554be0;
+    transform: translateY(-2px);
+}
+
+/* Общие настройки секций */
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.about p {
+    color: #626779;
+    font-size: 16px;
+    max-width: 700px;
+}
+
+/* Карточки проектов */
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #ececf2;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.project-number {
+    color: #6c63ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.project-card p {
+    color: #737789;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.tag {
+    display: inline-block;
+    background: #f0efff;
+    color: #6c63ff;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Подвал страницы */
+footer {
+    text-align: center;
+    color: #999dac;
+    font-size: 13px;
+    padding-top: 20px;
+}
+
+/* Адаптация для телефонов */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    .hero {
+        padding: 35px 22px;
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    /* Карточки располагаются друг под другом */
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 22px;
+    }
+}
